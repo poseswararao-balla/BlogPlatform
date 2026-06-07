@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "password123"
+  },
+  {
+    "name": "Harsha",
+    "email": "Harsha@123",
+    "password": "11"
+  },
+  {
+    "name": "Alex Mercer",
+    "email": "alex@inkflow.com",
+    "password": "password123"
+  },
+  {
+    "name": "harsha",
+    "email": "harsha@123",
+    "password": "11"
+  },
+  {
+    "name": "Posi",
+    "email": "posi@123",
+    "password": "22"
+  }
+]

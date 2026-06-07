@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1780809437536,
+    "title": "g",
+    "category": "vv",
+    "content": "uu",
+    "author": "User",
+    "date": "07/06/2026"
+  },
+  {
+    "id": 1780810253094,
+    "title": "My First Article (Updated)",
+    "category": "Tech",
+    "content": "This is the content of my first tech article on InkFlow. (Updated)",
+    "author": "Alex Mercer",
+    "userId": "alex@inkflow.com",
+    "date": "6/7/2026",
+    "likes": 1
+  },
+  {
+    "id": 1780810311494,
+    "title": "Reflections on Design",
+    "category": "Design",
+    "content": "Good design is invisible, responsive, and elegant.",
+    "author": "Alex Mercer",
+    "userId": "alex@inkflow.com",
+    "date": "6/7/2026",
+    "likes": 0
+  },
+  {
+    "id": 1780810744633,
+    "title": "de",
+    "category": "Design",
+    "content": "content is worthy",
+    "author": "harsha",
+    "userId": "harsha@123",
+    "date": "6/7/2026",
+    "likes": 1
+  },
+  {
+    "id": 1780810856794,
+    "title": "q",
+    "category": "Tech",
+    "content": "w",
+    "author": "Posi",
+    "userId": "posi@123",
+    "date": "6/7/2026",
+    "likes": 0
+  }
+]
